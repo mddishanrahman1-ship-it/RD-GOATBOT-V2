@@ -1,6 +1,6 @@
 /**
- * Created by Rahat
- * RAHAT GOAT-BOT-UPDATED - Web Control Panel
+ * Created by dishan
+ * DISHAN  GOAT-BOT-UPDATED - Web Control Panel
  * Panel password: set in the PANEL_PASSWORD constant below.
  */
 
@@ -16,7 +16,7 @@ const log = require("./logger/log.js");
 const ROOT = __dirname;
 const PORT = process.env.PORT || 3000;
 // ===== DASHBOARD PASSWORD (change it here) =====
-const PANEL_PASSWORD = "rahat123";
+const PANEL_PASSWORD = "admin123";
 const HOT_FILE = ".dashboard-hot.js";
 const LOG_LIMIT = 1500;
 const MAX_FILE_SIZE = 2 * 1024 * 1024;
@@ -961,7 +961,7 @@ const PAGE = String.raw`<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0713">
-<title>RAHAT CHATBOT- Control Panel</title>
+<title>DISHAN CHATBOT- Control Panel</title>
 <style>
 :root{
   --bg:#0b0713; --bg2:#140c22; --card:rgba(255,255,255,.05); --card2:rgba(255,255,255,.09);
@@ -1086,7 +1086,7 @@ footer .small{opacity:.7}
 <div id="login" class="login hidden">
   <div class="login-box">
     <div class="logo">&#128016;</div>
-    <h1>RAHAT GoatBot</h1>
+    <h1>DISHAN GoatBot</h1>
     <p>Enter the dashboard password to continue.</p>
     <input id="pw" class="field" type="password" placeholder="Password" autocomplete="current-password">
     <p id="loginErr" class="err-text"></p>
@@ -1098,7 +1098,7 @@ footer .small{opacity:.7}
   <header>
     <div class="brand">
       <div class="logo">&#128016;</div>
-      <div><h2>RAHAT GoatBot <span class="grad">Control Panel</span></h2><small id="hostInfo">-</small></div>
+      <div><h2>DISHAN GoatBot <span class="grad">Control Panel</span></h2><small id="hostInfo">-</small></div>
     </div>
     <span class="pill"><span id="botDot" class="dot"></span><span id="botState">-</span></span>
     <button id="restartBtn" class="btn danger sm">&#8635; Restart bot</button>
