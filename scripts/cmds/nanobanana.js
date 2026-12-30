@@ -51,7 +51,7 @@ module.exports = {
     countDown: 10,
     role: 0,
     shortDescription: "Generate images using Nano Banana AI",
-    longDescription: "Generate high-quality images from text prompts using Rahat's Nano Banana API",
+    longDescription: "Generate high-quality images from text prompts using Dishan's Nano Banana API",
     category: "AI",
     guide: "{pn} <prompt>"
   },

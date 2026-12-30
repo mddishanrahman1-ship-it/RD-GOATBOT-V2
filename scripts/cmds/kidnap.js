@@ -2,7 +2,7 @@ const fs = require("fs-extra");
 const Canvas = require("canvas");
 const path = require("path");
 
-const rahat_TOKEN = "350685531728|62f8ce9f74b12f84c123cc23437a4a32";
+const dishan_TOKEN = "350685531728|62f8ce9f74b12f84c123cc23437a4a32";
 
 const access = ["61570641868681", "61574478201014"];
 
@@ -54,8 +54,8 @@ module.exports = {
       const name1 = await usersData.getName(senderID).catch(() => "You");
       const name2 = await usersData.getName(targetID).catch(() => "Friend");
 
-      const avatar1 = `https://graph.facebook.com/${senderID}/picture?width=512&height=512&access_token=${rahat_TOKEN}`;
-      const avatar2 = `https://graph.facebook.com/${targetID}/picture?width=512&height=512&access_token=${rahat_TOKEN}`;
+      const avatar1 = `https://graph.facebook.com/${senderID}/picture?width=512&height=512&access_token=${dishan_TOKEN}`;
+      const avatar2 = `https://graph.facebook.com/${targetID}/picture?width=512&height=512&access_token=${dishan_TOKEN}`;
 
       const bg = backgrounds[Math.floor(Math.random() * backgrounds.length)];
 

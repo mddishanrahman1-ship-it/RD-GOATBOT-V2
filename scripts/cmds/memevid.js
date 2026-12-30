@@ -61,7 +61,7 @@ module.exports = {
     const { messageID, threadID } = event;
     const CACHE_DIR = path.join(__dirname, "cache");
     const MAX_RETRIES = 3;
-    const rahat_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+    const dishan_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
 
     api.setMessageReaction("⏳", messageID, () => {}, true);
 
@@ -81,7 +81,7 @@ module.exports = {
         const response = await axios({
           method: 'get',
           url: videoUrl,
-          headers: { "User-Agent": rahat_UA },
+          headers: { "User-Agent": dishan_UA },
           responseType: 'stream',
           timeout: 20000
         });

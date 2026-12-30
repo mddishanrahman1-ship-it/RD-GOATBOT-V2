@@ -28,12 +28,12 @@ module.exports = {
 
     const infoMsg = `👑 OWNER PROFILE
 
-👤 Name : Rahat Mahmud (RM)
+👤 Name : Dishan Mahmud (DSN)
 💻 GitHub : ${PORTFOLIO}
 📅 ${timeBD.format("DD MMMM, YYYY")}
 🕒 ${timeBD.format("hh:mm:ss A")}
 
-⚡ Powered by RAHAT`;
+⚡ Powered by DISHAN`;
 
     try {
       const video = await axios.get(videoLink, {

@@ -42,7 +42,7 @@ module.exports = {
       }
     }
 
-    const owner = "Rahat";
+    const owner = "Dishan";
     const bodyText = `✦•┈┈┈┈•✦
 ☆    📢 𝗡𝗢𝗧𝗜𝗙𝗜𝗖𝗔𝗧𝗜𝗢𝗡                      
 ✦•┈┈┈┈┈┈┈┈┈┈┈┈┈┈•✦
