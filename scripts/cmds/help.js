@@ -2,7 +2,7 @@ const axios = require("axios");
 const { getPrefix } = global.utils;
 const { commands, aliases } = global.GoatBot;
 
-const doNotDelete = "〲 𝙈𝘼𝙔𝘽𝙀 𝙍𝙈 〲";
+const doNotDelete = "〲 𝙈𝘼𝙔𝘽𝙀 𝘿𝙎𝙉 〲";
 const VIDEO_URL = "https://i.imgur.com/CWYuFtO.mp4";
 
 function getDescription(config, langCode) {
@@ -105,7 +105,7 @@ module.exports = {
 
       let helpMsg = `✦•┈┈┈┈•✦〔𝙂𝙊𝘼𝙏 𝘽𝙊𝙏 𝙐𝙋𝘿𝘼𝙏𝙀𝘿〕✦•┈┈┈┈•✦
 ┃
-☆ 👑 𝙊𝙒𝙉𝙀𝙍 : 𝙍𝘼𝙃𝘼𝙏
+☆ 👑 𝙊𝙒𝙉𝙀𝙍 : 𝘿𝙄𝙎𝙃𝘼𝙉
 ☆ ⚙️ 𝙋𝙍𝙀𝙁𝙄𝙓 : ${prefix}
 ☆ 📦 𝘾𝙊𝙈𝙈𝘼𝙉𝘿𝙎 : ${totalCommands}
 ┃
@@ -127,7 +127,7 @@ module.exports = {
       }
 
       helpMsg += `✦•┈┈┈┈•✦
-       ⚡ 𝙋𝙊𝙒𝙀𝙍𝙀𝘿 𝘽𝙔 𝙍𝘼𝙃𝘼𝙏`;
+       ⚡ 𝙋𝙊𝙒𝙀𝙍𝙀𝘿 𝘽𝙔 𝘿𝙄𝙎𝙃𝘼𝙉`;
 
       try {
         const video = await axios.get(VIDEO_URL, {

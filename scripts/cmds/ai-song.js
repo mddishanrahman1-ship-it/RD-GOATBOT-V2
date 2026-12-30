@@ -71,7 +71,7 @@ module.exports = {
 
 ⏱️ 𝗗𝘂𝗿𝗮𝘁𝗶𝗼𝗻: 6 – 120s (Default: 120)
 
-✦•┈┈┈┈•✦〔 ⚡ Powered by RM AI 〕✦•┈┈┈┈•✦
+✦•┈┈┈┈•✦〔 ⚡ Powered by DSN AI 〕✦•┈┈┈┈•✦
 `
     }
   },
@@ -122,7 +122,7 @@ Type {pn} help for full guide.`,
 
     const filePath = path.join(
       cacheDir,
-      `rahat_ai_song_${Date.now()}_${Math.random().toString(36).slice(2)}.mp3`
+      `dishan_ai_song_${Date.now()}_${Math.random().toString(36).slice(2)}.mp3`
     );
 
     let loadingMessage = null;

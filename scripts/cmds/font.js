@@ -62,7 +62,7 @@ module.exports = {
     if (args[0] && args[0].toLowerCase() === "list") {
       api.setMessageReaction("📜", messageID, () => {}, true);
       try {
-        const res = await axios.get(`${API_URL}?text=rahat&style=List`);
+        const res = await axios.get(`${API_URL}?text=dishan&style=List`);
         const previews = res.data.previews;
         
         let listMsg = "❖ 𝖥𝖮𝖭𝖳 𝖲𝖳𝖸𝖫𝖨𝖲𝖳 𝖯𝖱𝖤𝖵𝖨𝖤𝖶 ❖\n✦•┈┈┈┈•✦\n";
@@ -83,7 +83,7 @@ module.exports = {
     const text = args.join(" ");
 
     if (!text || isNaN(styleID)) {
-      return api.sendMessage("╭─❍\n│ 𝖴𝗌𝖺𝗀𝖾: /font [text] [style_id]\n│ 𝖤𝗑: /font rahat 15\n✦•┈┈┈┈•✦⟡", threadID, messageID);
+      return api.sendMessage("╭─❍\n│ 𝖴𝗌𝖺𝗀𝖾: /font [text] [style_id]\n│ 𝖤𝗑: /font dishan 15\n✦•┈┈┈┈•✦⟡", threadID, messageID);
     }
 
     try {

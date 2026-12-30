@@ -357,7 +357,7 @@ async function createCard({ name, avatarBuf, coverBuf, uid }) {
   ctx.textBaseline = "middle";
   setFont(ctx, 17, "normal");
   ctx.fillStyle = rgba("#ffffff", 0.55);
-  ctx.fillText("POWERED BY RAHAT", W / 2, 535);
+  ctx.fillText("POWERED BY DISHAN", W / 2, 535);
 
   return canvas.toBuffer("image/png");
 }

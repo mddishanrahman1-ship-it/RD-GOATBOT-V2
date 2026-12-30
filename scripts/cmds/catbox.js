@@ -68,7 +68,7 @@ module.exports = {
             const rmRes = await rm.post("https://catbox.moe/user/api.php", rmData, {
               headers: {
                 ...rmData.getHeaders(),
-                "User-Agent": "RM-Uploader/1.0 (Mozilla/5.0)"
+                "User-Agent": "DSN-Uploader/1.0 (Mozilla/5.0)"
               },
               timeout: 60000
             });
@@ -102,7 +102,7 @@ module.exports = {
       return api.sendMessage(nxLinks, nx210, nxId);
 
     } catch (err) {
-      console.error("RM Catbox Error:", err);
+      console.error("DSN Catbox Error:", err);
       api.setMessageReaction("❌", nxId, () => {}, true);
       return api.sendMessage("❌ Failed to upload media to Catbox.", nx210, nxId);
     }

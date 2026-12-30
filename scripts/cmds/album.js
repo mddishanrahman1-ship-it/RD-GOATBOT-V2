@@ -50,7 +50,7 @@ const streamPipeline = promisify(pipeline);
 
 const CACHE_DIR = path.join(__dirname, "cache");
 
-const rahat_UA =
+const dishan_UA =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36";
 
 if (!fs.existsSync(CACHE_DIR)) {
@@ -221,7 +221,7 @@ module.exports = {
         url: mediaUrl,
         responseType: "stream",
         headers: {
-          "User-Agent": rahat_UA
+          "User-Agent": dishan_UA
         }
       });
 

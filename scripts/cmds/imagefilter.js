@@ -60,7 +60,7 @@ module.exports = {
     author: "Rahat Mahmud",
     countDown: 3,
     role: 0,
-    shortDescription: "get 27 Image filter by Rahat",
+    shortDescription: "get 27 Image filter by Dishan",
     category: "image"
   },
 

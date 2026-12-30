@@ -121,7 +121,7 @@ module.exports = {
         }
 
         msg += `✦•┈┈┈┈•✦\n`;
-        msg += `✨ Operator: ${operator || "Rahat"}`;
+        msg += `✨ Operator: ${operator || "Dishan"}`;
 
         return message.reply(msg);
       } else {

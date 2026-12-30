@@ -3,7 +3,7 @@ const fs = require("fs-extra");
 const path = require("path");
 const axios = require("axios");
 
-const nx_210 = "Rahat";
+const nx_210 = "Dishan";
 
 module.exports = {
     config: {
@@ -552,7 +552,7 @@ async function createBalanceCard({
         "rgba(255,255,255,0.45)";
 
     ctx.fillText(
-        "MADE BY RAHAT",
+        "MADE BY DISHAN",
         745,
         420
     );
