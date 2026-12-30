@@ -90,7 +90,7 @@ module.exports = {
 
             api.setMessageReaction("✅", messageID, (err) => {}, true);
 
-            const msgBody = `❖ 𝖳𝖤𝖷𝖳 𝖳𝖮 𝖨𝖬𝖠𝖦𝖤 ❖\n✦•┈┈┈┈•✦\n✎ 𝖯𝗋𝗈𝗆𝗉𝗍: ${prompt}\n⏱️ 𝖲𝗉𝖾𝖾𝖽: ${timeTaken}𝗌\n✦•┈┈┈┈•✦\n𝖡𝗒 𝗋𝖺𝗁𝖺𝗍`;
+            const msgBody = `❖ 𝖳𝖤𝖷𝖳 𝖳𝖮 𝖨𝖬𝖠𝖦𝖤 ❖\n✦•┈┈┈┈•✦\n✎ 𝖯𝗋𝗈𝗆𝗉𝗍: ${prompt}\n⏱️ 𝖲𝗉𝖾𝖾𝖽: ${timeTaken}𝗌\n✦•┈┈┈┈•✦\n𝖡𝗒 𝖽𝗂𝗌𝗁𝖺𝗇`;
 
             return api.sendMessage({
                 body: msgBody,

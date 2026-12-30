@@ -1240,7 +1240,7 @@ function drawFooter(
     "rgba(255,255,255,0.45)";
 
   ctx.fillText(
-    "MADE BY RAHAT  •  BIGGER BALANCE, BIGGER DREAMS",
+    "MADE BY DISHAN  •  BIGGER BALANCE, BIGGER DREAMS",
     width / 2,
     height - 43
   );

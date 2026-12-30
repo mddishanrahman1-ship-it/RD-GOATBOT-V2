@@ -68,7 +68,7 @@ module.exports = {
     countDown: 5,
     role: 0,
     shortDescription: "Generate temp Gmail and check inbox",
-    longDescription: "Create a public temp Gmail and check its inbox using Rahat API",
+    longDescription: "Create a public temp Gmail and check its inbox using Dishan API",
     category: "utility",
     guide: "{pn} create\n{pn} inbox [email]"
   },

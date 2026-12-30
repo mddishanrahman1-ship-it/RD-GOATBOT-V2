@@ -482,7 +482,7 @@ function drawStatic(ctx, data, L) {
   ctx.textAlign = "left";
   setFont(ctx, 14, "normal");
   ctx.fillStyle = rgba("#ffffff", 0.5);
-  ctx.fillText("© Create by Rahat  |  All Systems Operational", 116, H - 38);
+  ctx.fillText("© Create by Dishan  |  All Systems Operational", 116, H - 38);
   ctx.textAlign = "right";
   ctx.fillText(`Generated: ${moment().format('HH:mm:ss')}`, W - 116, H - 38);
 }
